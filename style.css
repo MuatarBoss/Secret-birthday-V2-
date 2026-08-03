@@ -1,0 +1,540 @@
+/* ==========================
+   RESET
+   ========================== */
+
+   *{
+       margin:0;
+           padding:0;
+               box-sizing:border-box;
+                   font-family:'Poppins',sans-serif;
+                   }
+
+                   body{
+
+                       min-height:100vh;
+
+                           background:linear-gradient(135deg,#ff9ecf,#ffd6e5,#fff3b0);
+
+                               display:flex;
+
+                                   justify-content:center;
+
+                                       align-items:center;
+
+                                           overflow-x:hidden;
+
+                                               overflow-y:auto;
+
+                                               }
+
+                                               /* ==========================
+                                                  MAIN CONTAINER
+                                                  ========================== */
+
+                                                  .container{
+
+                                                      width:90%;
+
+                                                          max-width:700px;
+
+                                                              background:rgba(255,255,255,.25);
+
+                                                                  backdrop-filter:blur(15px);
+
+                                                                      border-radius:25px;
+
+                                                                          padding:30px;
+
+                                                                              box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+                                                                                  text-align:center;
+
+                                                                                      margin:30px auto;
+
+                                                                                      }
+
+                                                                                      /* ==========================
+                                                                                         HEADINGS
+                                                                                         ========================== */
+
+                                                                                         h1{
+
+                                                                                             color:#ff1493;
+
+                                                                                                 margin-bottom:15px;
+
+                                                                                                     font-size:38px;
+
+                                                                                                     }
+
+                                                                                                     h2{
+
+                                                                                                         color:#ff4d88;
+
+                                                                                                             margin:15px 0;
+
+                                                                                                             }
+
+                                                                                                             p{
+
+                                                                                                                 color:#444;
+
+                                                                                                                     line-height:28px;
+
+                                                                                                                         font-size:17px;
+
+                                                                                                                         }
+                                                                                                                         /* ==========================
+                                                                                                                            LOGIN SCREEN
+                                                                                                                            ========================== */
+
+                                                                                                                            .login-box{
+
+                                                                                                                                animation:fadeIn 1s ease;
+
+                                                                                                                                }
+
+                                                                                                                                input{
+
+                                                                                                                                    width:100%;
+
+                                                                                                                                        padding:15px;
+
+                                                                                                                                            margin-top:20px;
+
+                                                                                                                                                border:none;
+
+                                                                                                                                                    outline:none;
+
+                                                                                                                                                        border-radius:12px;
+
+                                                                                                                                                            font-size:17px;
+
+                                                                                                                                                                text-align:center;
+
+                                                                                                                                                                    background:white;
+
+                                                                                                                                                                        box-shadow:0 4px 12px rgba(0,0,0,.15);
+
+                                                                                                                                                                        }
+
+                                                                                                                                                                        input::placeholder{
+
+                                                                                                                                                                            color:#999;
+
+                                                                                                                                                                            }
+
+                                                                                                                                                                            button{
+
+                                                                                                                                                                                margin-top:20px;
+
+                                                                                                                                                                                    padding:14px 30px;
+
+                                                                                                                                                                                        border:none;
+
+                                                                                                                                                                                            border-radius:50px;
+
+                                                                                                                                                                                                background:#ff1493;
+
+                                                                                                                                                                                                    color:white;
+
+                                                                                                                                                                                                        font-size:17px;
+
+                                                                                                                                                                                                            font-weight:bold;
+
+                                                                                                                                                                                                                cursor:pointer;
+
+                                                                                                                                                                                                                    transition:.3s;
+
+                                                                                                                                                                                                                        box-shadow:0 6px 15px rgba(255,20,147,.35);
+
+                                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                                        button:hover{
+
+                                                                                                                                                                                                                            background:#ff4d88;
+
+                                                                                                                                                                                                                                transform:translateY(-3px) scale(1.03);
+
+                                                                                                                                                                                                                                }
+
+                                                                                                                                                                                                                                button:active{
+
+                                                                                                                                                                                                                                    transform:scale(.96);
+
+                                                                                                                                                                                                                                    }
+
+                                                                                                                                                                                                                                    #message{
+
+                                                                                                                                                                                                                                        margin-top:15px;
+
+                                                                                                                                                                                                                                            font-weight:bold;
+
+                                                                                                                                                                                                                                                font-size:17px;
+
+                                                                                                                                                                                                                                                }
+
+                                                                                                                                                                                                                                                /* ==========================
+                                                                                                                                                                                                                                                   HIDDEN CLASS
+                                                                                                                                                                                                                                                   ========================== */
+
+                                                                                                                                                                                                                                                   .hidden{
+
+                                                                                                                                                                                                                                                       display:none;
+
+                                                                                                                                                                                                                                                       }
+
+                                                                                                                                                                                                                                                       /* ==========================
+                                                                                                                                                                                                                                                          LOADING SCREEN
+                                                                                                                                                                                                                                                          ========================== */
+
+                                                                                                                                                                                                                                                          #loadingScreen{
+
+                                                                                                                                                                                                                                                              text-align:center;
+
+                                                                                                                                                                                                                                                              }
+
+                                                                                                                                                                                                                                                              .loading-bar{
+
+                                                                                                                                                                                                                                                                  width:100%;
+
+                                                                                                                                                                                                                                                                      height:18px;
+
+                                                                                                                                                                                                                                                                          background:#eee;
+
+                                                                                                                                                                                                                                                                              border-radius:50px;
+
+                                                                                                                                                                                                                                                                                  overflow:hidden;
+
+                                                                                                                                                                                                                                                                                      margin-top:20px;
+
+                                                                                                                                                                                                                                                                                      }
+
+                                                                                                                                                                                                                                                                                      #progress{
+
+                                                                                                                                                                                                                                                                                          width:0%;
+
+                                                                                                                                                                                                                                                                                              height:100%;
+
+                                                                                                                                                                                                                                                                                                  background:linear-gradient(90deg,#ff1493,#ff69b4,#ffb6c1);
+
+                                                                                                                                                                                                                                                                                                      border-radius:50px;
+
+                                                                                                                                                                                                                                                                                                      }
+                                                                                                                                                                                                                                                                                                      /* ==========================
+   BIRTHDAY PAGE
+========================== */
+
+#birthdayPage{
+
+    animation:fadeIn 1.2s ease;
+
+}
+
+.cake{
+
+    font-size:90px;
+
+    margin:25px 0;
+
+    animation:bounce 1.5s infinite alternate;
+
+}
+
+/* ==========================
+   CARDS
+========================== */
+
+.wish-card,
+.memory-box,
+.surprise-box,
+.dua-box{
+
+    background:rgba(255,255,255,.75);
+
+    border-radius:20px;
+
+    padding:20px;
+
+    margin:25px 0;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+}
+
+.memory-card{
+
+    background:white;
+
+    padding:15px;
+
+    margin:12px 0;
+
+    border-radius:15px;
+
+    font-size:18px;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.memory-card:hover{
+
+    transform:scale(1.03);
+
+}
+
+/* ==========================
+   GIFT MESSAGE
+========================== */
+
+#giftMessage,
+#surpriseMessage{
+
+    margin-top:20px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    color:#ff1493;
+
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer{
+
+    margin-top:35px;
+
+    padding-top:20px;
+
+    border-top:2px dashed #ffb6c1;
+
+}
+
+.footer p{
+
+    color:#ff1493;
+
+    font-weight:bold;
+
+}
+/* ==========================
+   ANIMATIONS
+========================== */
+
+@keyframes fadeIn{
+
+0%{
+opacity:0;
+transform:translateY(20px);
+}
+
+100%{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@keyframes bounce{
+
+0%{
+transform:translateY(0);
+}
+
+100%{
+transform:translateY(-12px);
+}
+
+}
+
+@keyframes floatUp{
+
+0%{
+transform:translateY(0);
+opacity:1;
+}
+
+100%{
+transform:translateY(-120vh);
+opacity:0;
+}
+
+}
+
+@keyframes fall{
+
+0%{
+transform:translateY(-20px) rotate(0deg);
+}
+
+100%{
+transform:translateY(120vh) rotate(720deg);
+}
+
+}
+
+/* ==========================
+   HEARTS
+========================== */
+
+.heart{
+
+position:fixed;
+
+bottom:-40px;
+
+font-size:24px;
+
+pointer-events:none;
+
+animation:floatUp 5s linear forwards;
+
+z-index:999;
+
+}
+
+/* ==========================
+   CONFETTI
+========================== */
+
+.confetti{
+
+position:fixed;
+
+top:-30px;
+
+font-size:22px;
+
+pointer-events:none;
+
+animation:fall 4s linear forwards;
+
+z-index:999;
+
+}
+
+/* ==========================
+   BALLOONS
+========================== */
+
+.balloon{
+
+position:fixed;
+
+bottom:-120px;
+
+font-size:50px;
+
+pointer-events:none;
+
+animation:floatUp 10s linear forwards;
+
+z-index:998;
+
+}
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media (max-width:768px){
+
+.container{
+
+width:95%;
+
+padding:20px;
+
+}
+
+h1{
+
+font-size:30px;
+
+}
+
+h2{
+
+font-size:22px;
+
+}
+
+p{
+
+font-size:16px;
+
+line-height:26px;
+
+}
+
+button{
+
+width:100%;
+
+font-size:16px;
+
+padding:14px;
+
+}
+
+input{
+
+font-size:16px;
+
+}
+
+.cake{
+
+font-size:70px;
+
+}
+
+.memory-card{
+
+font-size:16px;
+
+}
+
+}
+
+/* ==========================
+   PREMIUM EFFECTS
+========================== */
+
+button{
+
+transition:all .35s ease;
+
+}
+
+button:hover{
+
+box-shadow:0 0 20px rgba(255,20,147,.45);
+
+}
+
+.container{
+
+animation:fadeIn 1s ease;
+
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+::selection{
+
+background:#ff1493;
+
+color:white;
+
+}
